@@ -1,10 +1,10 @@
 === Arvexa Performance Overlay ===
-Contributors: arvexa, balloodn
+Contributors: balloodn
 Tags: performance, profiler, debug, web vitals, sql queries
 Requires at least: 5.3
 Tested up to: 7.0
-Requires PHP: 7.2
-Stable tag: 1.0.0
+Requires PHP: 7.4
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,6 +69,9 @@ No. Everything is measured and displayed in your browser on your own site. Arvex
 4. The pill — the only thing visible until you need more.
 
 == Changelog ==
+
+= 1.0.1 =
+* Compatibility release for WordPress 7.0. Updated the required PHP version metadata to match WordPress core.
 
 = 1.0.0 =
 * Initial public release.
