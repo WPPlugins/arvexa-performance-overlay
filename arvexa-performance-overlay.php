@@ -3,7 +3,7 @@
  * Plugin Name: Arvexa Performance Overlay
  * Plugin URI:  https://plugins.arvexa.ru/performance.html
  * Description: A live on-page performance overlay for admins: PHP time, SQL queries attributed per plugin, memory, autoload size, Web Vitals (LCP / CLS / INP / TTFB), DOM size and network cost.
- * Version:     1.0.2
+ * Version:     1.2.0
  * Author:      Arvexa
  * Author URI:  https://arvexa.ru
  * License:     GPL-2.0-or-later
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ARVEXA_PERFORMANCE_OVERLAY_VERSION', '1.0.2' );
+define( 'ARVEXA_PERFORMANCE_OVERLAY_VERSION', '1.2.0' );
 define( 'ARVEXA_PERFORMANCE_OVERLAY_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ARVEXA_PERFORMANCE_OVERLAY_URL', plugin_dir_url( __FILE__ ) );
 
