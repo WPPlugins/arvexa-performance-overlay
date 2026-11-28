@@ -2,9 +2,9 @@
 Contributors: balloodn
 Tags: performance, profiler, debug, web vitals, sql queries
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,10 @@ No. Everything is measured and displayed in your browser on your own site. Arvex
 3. The Performance settings page: choose the interface theme, check WordPress Core and open PageSpeed Insights.
 
 == Changelog ==
+
+= 1.2.1 =
+* Checked compatibility with WordPress 7.2 RC1 on PHP 8.4.
+* Kept compatibility metadata in readme.txt and addressed Plugin Check findings.
 
 = 1.2.0 =
 * Added repeated-query detection for duplicate and N+1-shaped SQL statements.
